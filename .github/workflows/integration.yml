@@ -6,7 +6,7 @@ on:
       - 'main'
       - 'release/**/*'
   pull_request:
-    branches:
+    branches:[![Integration](https://github.com/Vpn1234678/get-gke-credentials/actions/workflows/integration.yml/badge.svg?event=registry_package)](https://github.com/Vpn1234678/get-gke-credentials/actions/workflows/integration.yml)
       - 'main'
       - 'release/**/*'
   workflow_dispatch:
